@@ -1,0 +1,6 @@
+{
+  "name": "Numerical Differentiation Calculator",
+  "description": "Interactive Newton Forward and Backward Difference Methods calculator with step-by-step simulation, theory, algorithms, difference tables, interactive charts, and formula rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
